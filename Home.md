@@ -1,0 +1,2 @@
+The Dark Souls 1 story begins in an era of everlasting dragons before the First Flame brought disparity, followed by the Age of Fire, marked by Gwyn, Nito, and the Witch of Izalith overthrowing the dragons. This age is now fading, and the player, a cursed Undead branded with the [Dark Sign] is tasked with completing a pilgrimage to discover the fate of the Undead. The ultimate goal is to reach the [Kiln of the First Flame] and choose to either [link the flame],or prolonging the Age of Fire, or allow it to fade, ushering in an [Age of Dark]
+
